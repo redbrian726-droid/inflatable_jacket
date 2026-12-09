@@ -1,0 +1,10 @@
+#include <iostream>
+
+char filename='temp_record.csv';
+void generate_cooling_chart (){
+
+}
+
+void map_insulation_to_inflation (){
+
+}
